@@ -1,0 +1,12 @@
+{
+    "laptop": {
+        "name": "Sample Laptop",
+        "price": 999.99,
+        "quantity": 1
+    },
+    "smartphone": {
+        "name": "Sample Smartphone",
+        "price": 599.99,
+        "quantity": 2
+    }
+}

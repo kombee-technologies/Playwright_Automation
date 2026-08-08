@@ -1,0 +1,12 @@
+node_modules/
+.env
+
+playwright-report/
+test-results/
+
+reports/
+screenshots/
+videos/
+downloads/
+
+*.log

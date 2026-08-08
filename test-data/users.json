@@ -1,0 +1,10 @@
+{
+    "validUser": {
+        "email": "Swapnil.thawre06@gmail.com",
+        "password": "password"
+    },
+    "invalidUser": {
+        "email": "invalid@example.com",
+        "password": "WrongPassword"
+    }
+}
